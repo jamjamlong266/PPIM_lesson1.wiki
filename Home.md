@@ -16,8 +16,8 @@ Tag are using to form elements in HTML. This is HTML tag <html></html>, tag must
 
 **## Type of typo in tags**
 ***
-<h1></h1> Heading 1, font-size: 24px;
-<h2></h2> Heading 2, font-size: 22px;
-<h3></h3> Heading 3, font-size: 18px;
+`<h1></h1>` Heading 1, font-size: 24px;
+`<h2></h2>` Heading 2, font-size: 22px;
+`<h3></h3>` Heading 3, font-size: 18px;
 
 
