@@ -11,5 +11,7 @@
 
 
 Tag are using to form elements in HTML. This is HTML tag <html></html>, tag must be open and close.
+`<head></head>` is mostly for controlling your page design.
+`<body></body>` is for designing the layout.
 
 
